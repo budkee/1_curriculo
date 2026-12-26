@@ -1,0 +1,19 @@
+ // Cor
+ $primary: #341B40;
+ $secondary: #531D6C;
+
+ // Fontes (usadas no template)
+ $font-family-sans-serif: "Muli", "Helvetica Neue", Helvetica, Arial, sans-serif;
+ $headings-font-family: "Saira Extra Condensed", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+ // Tamanhos e pesos
+ $headings-font-weight: 700;
+ $font-weight-base: 400;
+
+ // Cores complementares (mantendo consistência com o template)
+ $body-bg: #fff;
+ $body-color: #343a40;
+
+ // Links e botões
+ $link-color: $primary;
+ $link-hover-color: darken($primary, 10%);

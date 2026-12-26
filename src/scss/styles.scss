@@ -1,0 +1,8 @@
+// 1. Abstracts: Importe suas variáveis e mixins primeiro.
+@use 'variables';
+@use 'template';
+@use 'custom';
+
+// 2. Vendor: Se estiver usando Bootstrap, importe aqui.
+@use 'bootstrap/scss/bootstrap' as *;
+ 

@@ -1,0 +1,10 @@
+@use 'variables';
+
+
+a {
+    color: $primary;
+    :hover {
+        color: $secondary;
+    }
+
+}
